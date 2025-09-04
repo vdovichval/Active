@@ -48,7 +48,8 @@ This tutorial outlines the implementation of on-premises Active Directory within
 - Select Windows Server 2022: Azure Edition - x64 Gen2 as the image
 - size    (Standard_D2s_v3 - 2 vcpus, 8 GiB memory)
 - Create a username and password for your VM DC-1
-![image](https://github.com/user-attachments/assets/2341bf39-8667-420b-953f-caeb221df308)
+![image]![1](https://github.com/user-attachments/assets/da45a80b-66cc-48ca-890b-dfe63dadef57)
+
 
 
 2. Create a virtual machine this will be our client machine
@@ -60,7 +61,8 @@ This tutorial outlines the implementation of on-premises Active Directory within
 - Create a username and password for your VM client-1
 - Make sure to select the same resource group and Virtual networkfrom the DC-01 VM
 
-![image](https://github.com/user-attachments/assets/d592b6eb-f3e6-4410-88da-555c82419bbb)
+![image]![2](https://github.com/user-attachments/assets/c324b7fe-42c7-49ea-a289-3689d6ca9eb7)
+
 
 3. Set the Domain Controller's Private IP to static
 
@@ -68,14 +70,16 @@ This tutorial outlines the implementation of on-premises Active Directory within
 
 - Once the VM has been deployed, proceed to the VM overview page and select "Networking" -> network setting  on the left side.
 
-![image](https://github.com/user-attachments/assets/678e0d6a-b2bd-46a8-94ad-bb972353e47f)
+![image]![3](https://github.com/user-attachments/assets/3a5b0bc0-be14-4724-8d9c-7bdc41f4499d)
+
 
 
 
 - Select Network Interface Card -> IP configurations -> ipconfig1 and set Private IP address allocation to static.
 
 
-![image](https://github.com/user-attachments/assets/3b93fcde-31d0-444f-81d1-54103b6b5a5e)
+![image]![4](https://github.com/user-attachments/assets/af30d1b0-d4b2-4a18-b09c-9688c52b74ab)
+
 
 
 4.Login to DC-01 using remote desktop (for mac user use windows app)
@@ -84,7 +88,8 @@ This tutorial outlines the implementation of on-premises Active Directory within
 - Enter the password and username you created for your VM 
 - Login
 
-![image](https://github.com/user-attachments/assets/8240c4c0-2281-4d35-86ea-f631e2ce9180)
+![image]![5](https://github.com/user-attachments/assets/d5332255-842e-4a14-ab53-984677f945e7)
+
 
 
 5. Once logged in to DC_1 i will enable inbound ICMP traffic to allow for Client-1's ping
@@ -181,7 +186,7 @@ Configure and install Active Directory services on the designated Domain Control
 
 - Select a custom DNS server and type in the private ip address of DC-01 and save then restart Client-01
 
-![image](https://github.com/user-attachments/assets/8258c825-8030-4c55-85db-9228cceb7ed3)
+![image]
 
 - From Client-1, open PowerShell and run ipconfig /all
 - The output for the DNS settings should show DC-1's private IP Address I
