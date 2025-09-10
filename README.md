@@ -48,7 +48,7 @@ This tutorial outlines the implementation of on-premises Active Directory within
 - Select Windows Server 2022: Azure Edition - x64 Gen2 as the image
 - size    (Standard_D2s_v3 - 2 vcpus, 8 GiB memory)
 - Create a username and password for your VM DC-1
-![image]![1](https://github.com/user-attachments/assets/da45a80b-66cc-48ca-890b-dfe63dadef57)
+![image](https://github.com/user-attachments/assets/da45a80b-66cc-48ca-890b-dfe63dadef57)
 
 
 
@@ -61,7 +61,7 @@ This tutorial outlines the implementation of on-premises Active Directory within
 - Create a username and password for your VM client-1
 - Make sure to select the same resource group and Virtual networkfrom the DC-01 VM
 
-![image]![2](https://github.com/user-attachments/assets/c324b7fe-42c7-49ea-a289-3689d6ca9eb7)
+![image](https://github.com/user-attachments/assets/c324b7fe-42c7-49ea-a289-3689d6ca9eb7)
 
 
 3. Set the Domain Controller's Private IP to static
@@ -70,7 +70,7 @@ This tutorial outlines the implementation of on-premises Active Directory within
 
 - Once the VM has been deployed, proceed to the VM overview page and select "Networking" -> network setting  on the left side.
 
-![image]![3](https://github.com/user-attachments/assets/3a5b0bc0-be14-4724-8d9c-7bdc41f4499d)
+![image](https://github.com/user-attachments/assets/3a5b0bc0-be14-4724-8d9c-7bdc41f4499d)
 
 
 
@@ -78,7 +78,7 @@ This tutorial outlines the implementation of on-premises Active Directory within
 - Select Network Interface Card -> IP configurations -> ipconfig1 and set Private IP address allocation to static.
 
 
-![image]![4](https://github.com/user-attachments/assets/af30d1b0-d4b2-4a18-b09c-9688c52b74ab)
+![image](https://github.com/user-attachments/assets/af30d1b0-d4b2-4a18-b09c-9688c52b74ab)
 
 
 
@@ -88,7 +88,8 @@ This tutorial outlines the implementation of on-premises Active Directory within
 - Enter the password and username you created for your VM 
 - Login
 
-![image]![5](https://github.com/user-attachments/assets/d5332255-842e-4a14-ab53-984677f945e7)
+![image](https://github.com/user-attachments/assets/c785be53-ae5c-46a1-8037-a45ea6f3aa9b)
+
 
 
 
@@ -172,7 +173,8 @@ Configure and install Active Directory services on the designated Domain Control
 
 - Use jane _admin as your admin account from now on
 
-![image](https://github.com/user-attachments/assets/0c062ab7-29b0-4a14-a4d3-35ddaea00639)
+![image](https://github.com/user-attachments/assets/dca21555-1d48-48ea-a628-92c499eda239)
+
 
 
 
@@ -186,12 +188,13 @@ Configure and install Active Directory services on the designated Domain Control
 
 - Select a custom DNS server and type in the private ip address of DC-01 and save then restart Client-01
 
-![image]
+![image(https://github.com/user-attachments/assets/c698f5ad-0ccc-4351-91ac-ceb436d52902)
+
 
 - From Client-1, open PowerShell and run ipconfig /all
 - The output for the DNS settings should show DC-1's private IP Address I
 
-![image](https://github.com/user-attachments/assets/6a262bb6-d5be-4328-9e50-4d5540ecaa88)
+![image](https://github.com/user-attachments/assets/9b317f5b-cd9d-4456-831a-45b1db72318c)
 
 8. Login to Client-1 as the original local admin and join it to the domain (computer will restart)
 
@@ -280,7 +283,8 @@ Setting up Remote Desktop for non-administrative users on Client-1 and creating 
 
  - Take note of the default password in the script (Password1) for all users 
 
-![image](https://github.com/user-attachments/assets/f7ed89f4-794c-437e-9733-ab5d1a46ac1c)
+![image](https://github.com/user-attachments/assets/ce7ff59e-0c92-4100-bf5a-2dc328bb09f3)
+
 
 
 - As you can see the Powershell script created a user with the username "bid.tuk" We were able to login to Client-1 with his credentials as a normal user.
