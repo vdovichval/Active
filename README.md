@@ -78,8 +78,7 @@ This tutorial outlines the implementation of on-premises Active Directory within
 - Select Network Interface Card -> IP configurations -> ipconfig1 and set Private IP address allocation to static.
 
 
-![image](https://github.com/user-attachments/assets/af30d1b0-d4b2-4a18-b09c-9688c52b74ab)
-
+![image](https://github.com/user-attachments/assets/c785be53-ae5c-46a1-8037-a45ea6f3aa9b)
 
 
 4.Login to DC-01 using remote desktop (for mac user use windows app)
@@ -88,7 +87,8 @@ This tutorial outlines the implementation of on-premises Active Directory within
 - Enter the password and username you created for your VM 
 - Login
 
-![image](https://github.com/user-attachments/assets/c785be53-ae5c-46a1-8037-a45ea6f3aa9b)
+![image](https://github.com/user-attachments/assets/beb59976-df9c-4f93-a7ed-b7e841ca096d)
+
 
 
 
